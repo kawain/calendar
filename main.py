@@ -5,25 +5,6 @@ from datetime import date
 # https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
 # 国民の祝日CSVから
 holidays = [
-    "2025/1/1",
-    "2025/1/13",
-    "2025/2/11",
-    "2025/2/23",
-    "2025/2/24",
-    "2025/3/20",
-    "2025/4/29",
-    "2025/5/3",
-    "2025/5/4",
-    "2025/5/5",
-    "2025/5/6",
-    "2025/7/21",
-    "2025/8/11",
-    "2025/9/15",
-    "2025/9/23",
-    "2025/10/13",
-    "2025/11/3",
-    "2025/11/23",
-    "2025/11/24",
     "2026/1/1",
     "2026/1/12",
     "2026/2/11",
@@ -53,7 +34,7 @@ def create_calendar_html_with_holidays():
     with open("./style.css", "r", encoding="utf-8") as f:
         css = f.read()
 
-    start_date_str = "2025-07-01"
+    start_date_str = "2026-01-01"
     end_date_str = "2026-12-31"
 
     start_dt = date.fromisoformat(start_date_str)
@@ -120,5 +101,5 @@ def create_calendar_html_with_holidays():
 
 
 # HTMLファイルとして保存
-with open("calendar_2025_2026_with_holidays.html", "w", encoding="utf-8") as f:
+with open("calendar_2026_with_holidays.html", "w", encoding="utf-8") as f:
     f.write(create_calendar_html_with_holidays())
